@@ -2,6 +2,7 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
+  base:"/MyLearningBlog",
   title: "自然语言处理实验室",
   description: "学习经历",
   themeConfig: {
