@@ -42,7 +42,7 @@ jobs:
       - name: Build with VitePress
         run:  npm run docs:build
 
-      - run:ls -la && find . -maxdepth 4 -name "dist" -type d
+      - run: ls -la && find . -maxdepth 4 -name "dist" -type d
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
