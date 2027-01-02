@@ -69,7 +69,8 @@ export default defineConfig({
               text: '🌱 部署篇: 上线与运维',
               collapsed: true, // 设成 true 默认折叠，点箭头展开
               items: [
-                { text: '1. Github Page 部署', link: '/notes/fullstack/deploy' }
+                { text: '1. Github Page 部署', link: '/notes/fullstack/deploy' },
+                { text: '2. SSH 网络连接问题', link: '/notes/fullstack/connection' }
               ]
             },
 
